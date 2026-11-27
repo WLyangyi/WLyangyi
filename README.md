@@ -13,7 +13,7 @@
 
 <br/>
 
-## 🚀 我在做什么
+## 🚀 What I've Built
 
 <div align="center">
 
@@ -21,20 +21,36 @@
   <tr>
     <td align="left" width="50%" valign="top">
 
-**🧠 [知枢星图](https://github.com/WLyangyi/zhishuxingtu)**
+**🧠 [Zhishu Xingtu](https://github.com/WLyangyi/zhishuxingtu)** — *AI Knowledge Base*
 
-一个用 AI 驱动的个人知识库：双向链接 + 可视化知识图谱 + 智能问答与检索，让零散的笔记和网页连成一张网。
+A personal knowledge system that turns scattered notes, links and files into a connected web. Built with bidirectional linking, an interactive knowledge graph, and AI-powered Q&amp;A with semantic search.
 
-`Python` · `知识图谱` · `AI 问答` · `可视化`
+<span align="left">
+
+- 🧩 Bidirectional links &amp; visual graph
+- 🤖 LLM-based question answering &amp; retrieval
+- 🗂️ Tags, folders &amp; multi-source capture
+
+</span>
+
+`Python` · `Knowledge Graph` · `LLM` · `Search`
 
     </td>
     <td align="left" width="50%" valign="top">
 
-**🎓 [youxuezaixian](https://github.com/WLyangyi/youxuezaixian)**
+**🎓 [youxuezaixian](https://github.com/WLyangyi/youxuezaixian)** — *Online Learning Platform*
 
-覆盖在线教育、社交与电商的综合平台，独立负责学习进度、优惠券、积分排行等核心模块，攻克高并发下的数据一致性难题。
+A full-stack education platform covering online courses, social features and e-commerce. Owned core modules including learning progress, coupons and leaderboards, with a focus on performance and data consistency under high concurrency.
 
-`Java` · `高并发` · `分布式` · `数据一致性`
+<span align="left">
+
+- 📚 Learning progress &amp; course delivery
+- 🎟️ Coupon and points leaderboard systems
+- ⚙️ High-concurrency, data-consistency engineering
+
+</span>
+
+`Java` · `High Concurrency` · `Distributed Systems` · `Data Consistency`
 
     </td>
   </tr>
@@ -48,6 +64,6 @@
 
 <br/><br/>
 
-<sub>✨ 少一点数字，多一点作品 · Made with ❤️ &amp; code</sub>
+<sub>✨ Fewer numbers, more craft · Made with ❤️ &amp; code</sub>
 
 </div>
