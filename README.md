@@ -15,48 +15,26 @@
 
 ## 🚀 What I've Built
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="left" width="50%" valign="top">
-
-**🧠 [Zhishu Xingtu](https://github.com/WLyangyi/zhishuxingtu)** — *AI Knowledge Base*
-
-A personal knowledge system that turns scattered notes, links and files into a connected web. Built with bidirectional linking, an interactive knowledge graph, and AI-powered Q&amp;A with semantic search.
-
-<span align="left">
-
-- 🧩 Bidirectional links &amp; visual graph
-- 🤖 LLM-based question answering &amp; retrieval
-- 🗂️ Tags, folders &amp; multi-source capture
-
-</span>
-
-`Python` · `Knowledge Graph` · `LLM` · `Search`
-
-    </td>
-    <td align="left" width="50%" valign="top">
-
-**🎓 [youxuezaixian](https://github.com/WLyangyi/youxuezaixian)** — *Online Learning Platform*
-
-A full-stack education platform covering online courses, social features and e-commerce. Owned core modules including learning progress, coupons and leaderboards, with a focus on performance and data consistency under high concurrency.
-
-<span align="left">
-
-- 📚 Learning progress &amp; course delivery
-- 🎟️ Coupon and points leaderboard systems
-- ⚙️ High-concurrency, data-consistency engineering
-
-</span>
-
-`Java` · `High Concurrency` · `Distributed Systems` · `Data Consistency`
-
-    </td>
-  </tr>
+<table align="center">
+<tr>
+<td align="left" width="50%" valign="top">
+<b>🧠 <a href="https://github.com/WLyangyi/zhishuxingtu">Zhishu Xingtu</a></b> — <i>AI Knowledge Base</i><br/><br/>
+A personal knowledge system that turns scattered notes, links and files into a connected web. Built with bidirectional linking, an interactive knowledge graph, and AI-powered Q&amp;A with semantic search.<br/><br/>
+🧩 Bidirectional links &amp; visual graph<br/>
+🤖 LLM-based question answering &amp; retrieval<br/>
+🗂️ Tags, folders &amp; multi-source capture<br/><br/>
+<code>Python</code> · <code>Knowledge Graph</code> · <code>LLM</code> · <code>Search</code>
+</td>
+<td align="left" width="50%" valign="top">
+<b>🎓 <a href="https://github.com/WLyangyi/youxuezaixian">youxuezaixian</a></b> — <i>Online Learning Platform</i><br/><br/>
+A full-stack education platform covering online courses, social features and e-commerce. Owned core modules including learning progress, coupons and leaderboards, with a focus on performance and data consistency under high concurrency.<br/><br/>
+📚 Learning progress &amp; course delivery<br/>
+🎟️ Coupon and points leaderboard systems<br/>
+⚙️ High-concurrency, data-consistency engineering<br/><br/>
+<code>Java</code> · <code>High Concurrency</code> · <code>Distributed Systems</code> · <code>Data Consistency</code>
+</td>
+</tr>
 </table>
-
-</div>
 
 <div align="center">
 
