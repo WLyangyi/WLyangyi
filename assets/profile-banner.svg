@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-label="WLyangyi profile banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#131a2a"/>
+      <stop offset="100%" stop-color="#1a1230"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c792ff"/>
+      <stop offset="50%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c792ff" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#a371f7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1080" height="300" rx="14" fill="url(#grid)"/>
+  <rect x="640" y="-60" width="500" height="420" fill="url(#glow)"/>
+  <circle cx="905" cy="150" r="150" fill="url(#orb)"/>
+
+  <!-- decorative orbit rings -->
+  <g fill="none" stroke="#c792ff" stroke-opacity="0.28">
+    <ellipse cx="905" cy="150" rx="118" ry="118" stroke-width="1"/>
+    <ellipse cx="905" cy="150" rx="86" ry="86" stroke-width="1" stroke-dasharray="4 7"/>
+    <ellipse cx="905" cy="150" rx="54" ry="54" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g fill="#c792ff">
+    <circle cx="905" cy="32" r="4"/>
+    <circle cx="1023" cy="150" r="3"/>
+    <circle cx="851" cy="150" r="3" fill="#58a6ff"/>
+  </g>
+
+  <!-- left accent bar -->
+  <rect x="0" y="34" width="5" height="232" rx="2.5" fill="url(#accent)"/>
+
+  <!-- greeting -->
+  <text x="52" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#8b949e">Hello, I'm</text>
+
+  <!-- name -->
+  <text x="50" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f0f6fc">WLyangyi</text>
+  <rect x="52" y="176" width="188" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- role -->
+  <text x="52" y="218" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#c9d1d9">Backend / Full-stack Developer</text>
+
+  <!-- tagline -->
+  <text x="52" y="256" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Python · Dart / Flutter · AI applications · 高并发系统设计</text>
+</svg>
